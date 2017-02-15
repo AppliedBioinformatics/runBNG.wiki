@@ -13,4 +13,4 @@ Usage: runBNG [fa2cmap] [mol_qty] [repeatCheck] [denovo] [compare] [hybrid] [SV]
         hybrid          perform BioNano hybrid scaffolding.
         SV              structural variation detection.
 
-Please select one of the given options and continue
+Please select one of the given options and continue.
