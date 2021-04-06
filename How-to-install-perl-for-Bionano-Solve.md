@@ -1,4 +1,3 @@
-# How to install perl for Bionano Solve 
 **Bionano Solve** package needs specific **perl** versions, particularly during the hybrid scaffolding step. Installing **perl** is not a trivial task on the server and you may fail to make it work if you install it using the source code. To solve this problem, you may follow the steps below to install **perl** without root permission.
 
 ## Using perlbrew
